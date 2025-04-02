@@ -15,7 +15,7 @@ cd /rocker_scripts/
 ### Step 3
 Stop wsl-whisper-step1 image and go back to powershell
 ```powershell
-$containerId = docker ps -a --filter "ancestor=wsl-whisper-step1" --filter "status=exited" --format "{{.ID}}" | Select-Object -First 1
+$containerId = docker ps -a --filter "ancestor=wsl-whisper-step1" --format "{{.ID}}" | Select-Object -First 1
 docker commit $containerId jmgirard/wsl-whisper
 docker push jmgirard/wsl-whisper
 ```
