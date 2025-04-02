@@ -17,4 +17,6 @@ Stop the `step1` image and go back to PowerShell
 $containerId = docker ps -a --filter "ancestor=step1" --format "{{.ID}}" | Select-Object -First 1
 docker commit $containerId jmgirard/wsl-whisper
 docker push jmgirard/wsl-whisper
+docker tag jmgirard/wsl-whisper ghcr.io/jmgirard/wsl-whisper
+docker push ghcr.io/jmgirard/wsl-whisper
 ```
