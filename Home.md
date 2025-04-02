@@ -8,8 +8,7 @@ docker run --gpus all -t step1
 ### Step 2
 In Docker Desktop, after clicking on the `step1` container and going to the Exec tab:
 ```bash
-cd /rocker_scripts/
-./install_whisper.sh
+./rocker_scripts/install_whisper.sh
 ```
 
 ### Step 3
